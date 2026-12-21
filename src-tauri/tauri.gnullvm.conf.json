@@ -1,0 +1,11 @@
+{
+  "bundle": {
+    "resources": {
+      "binaries/notices/*win32-x64*": "binaries/notices/",
+      "target/x86_64-pc-windows-gnullvm/release/WebView2Loader.dll": "WebView2Loader.dll"
+    },
+    "windows": {
+      "nsis": {"compression":"zlib"}
+    }
+  }
+}

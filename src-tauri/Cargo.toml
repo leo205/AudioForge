@@ -1,0 +1,25 @@
+[package]
+name = "audioforge"
+version = "0.1.0"
+edition = "2021"
+description = "Local desktop audio converter"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+base64 = "0.23"
+tempfile = "3"
+url = "2"
+open = "5"
+rfd = "0.17"
+arboard = { version = "3", default-features = false }
+rusqlite = { version = "0.38", features = ["bundled"] }
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "native-tls"] }
+
+[dev-dependencies]
+tauri = { version = "2", features = ["test"] }

@@ -1,0 +1,1 @@
+{"identifier":"main-events","description":"Only the main window can subscribe to job events.","windows":["main"],"permissions":["core:event:allow-listen","core:event:allow-unlisten"]}

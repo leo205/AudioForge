@@ -1,0 +1,9 @@
+.tools/
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/binaries/*
+.DS_Store
+coverage/
+installers/
